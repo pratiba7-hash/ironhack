@@ -1,0 +1,8 @@
+{
+  "features": {
+    "markdown_ingestion": true,
+    "prompt_template_loading": true,
+    "prompt_logging": true,
+    "llm_generation": true
+  }
+}

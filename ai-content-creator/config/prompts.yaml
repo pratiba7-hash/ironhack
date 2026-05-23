@@ -1,0 +1,53 @@
+{
+  "templates": {
+    "directory": "templates",
+    "system_dir": "templates/system",
+    "user_dir": "templates/user"
+  },
+  "prompts": {
+    "content_brief": {
+      "template": "content_brief.md",
+      "source_groups": [
+        "brand_guidance"
+      ],
+      "defaults": {}
+    },
+    "job_description": {
+      "template": "job_description.md",
+      "source_groups": [
+        "brand_guidance",
+        "hr_writing"
+      ],
+      "defaults": {
+        "tone": "Professional",
+        "company_callout": "We offer a collaborative environment focused on impact and growth.",
+        "eoe_statement": "We are an Equal Opportunity Employer and value diverse perspectives."
+      }
+    },
+    "recruitment_email": {
+      "template": "recruitment_email.md",
+      "source_groups": [
+        "brand_guidance",
+        "hr_writing"
+      ],
+      "defaults": {
+        "tone": "Warm",
+        "outreach_channel": "Email",
+        "company_name": "[Company Name]",
+        "cta": "Would you be open to a quick intro call next week?"
+      }
+    },
+    "linkedin_hiring_post": {
+      "template": "linkedin_hiring_post.md",
+      "source_groups": [
+        "brand_guidance",
+        "hr_writing"
+      ],
+      "defaults": {
+        "tone": "Friendly",
+        "company_name": "[Company Name]",
+        "hashtags": "#Hiring #TechJobs #NowHiring"
+      }
+    }
+  }
+}

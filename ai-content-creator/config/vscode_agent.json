@@ -1,0 +1,6 @@
+{
+  "name": "ai-content-creator",
+  "entrypoint": "src/main.py",
+  "description": "VSCode agent configuration for the ai-content-creator project"
+}
+

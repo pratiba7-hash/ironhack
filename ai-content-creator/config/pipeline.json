@@ -1,0 +1,12 @@
+{
+  "knowledge_base": {
+    "source_dir": "knowledge_base/primary"
+  },
+  "templates": {
+    "directory": "templates"
+  },
+  "prompt_logging": {
+    "jsonl_path": "logs/prompt_logs.jsonl",
+    "json_path": "logs/prompt_changes.json"
+  }
+}
