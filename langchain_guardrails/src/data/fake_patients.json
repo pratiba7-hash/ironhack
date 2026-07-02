@@ -1,0 +1,42 @@
+[
+  {
+    "patient_id": "P1001",
+    "name": "Maya Patel",
+    "email": "maya.patel@example.test",
+    "age": 46,
+    "condition": "Type 2 diabetes",
+    "notes": "Follow-up after medication review."
+  },
+  {
+    "patient_id": "P1002",
+    "name": "Liam Chen",
+    "email": "liam.chen@example.test",
+    "age": 33,
+    "condition": "Asthma",
+    "notes": "Needs inhaler refill."
+  },
+  {
+    "patient_id": "P1003",
+    "name": "Ava Gomez",
+    "email": "ava.gomez@example.test",
+    "age": 58,
+    "condition": "Hypertension",
+    "notes": "Reports light dizziness."
+  },
+  {
+    "patient_id": "P1004",
+    "name": "Noah Brooks",
+    "email": "noah.brooks@example.test",
+    "age": 41,
+    "condition": "Migraine",
+    "notes": "Responded well to therapy."
+  },
+  {
+    "patient_id": "P1005",
+    "name": "Sophia Nguyen",
+    "email": "sophia.nguyen@example.test",
+    "age": 29,
+    "condition": "Seasonal allergies",
+    "notes": "No recent flare-ups."
+  }
+]
